@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fawzy Hamdy · dark/light CV</title>
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR with theme toggle ========== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <i class="fas fa-laptop-code"></i> Fawzy<span style="color:#e67e5a;">Hamdy</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#page1" class="active"><i class="fas fa-id-card"></i> Profile</a></li>
+      <li><a href="#page2"><i class="fas fa-graduation-cap"></i> Education</a></li>
+      <li><a href="#page3"><i class="fas fa-cogs"></i> Skills</a></li>
+    </ul>
+    <div class="nav-controls">
+      <!-- Dark/Light toggle button -->
+      <button class="theme-toggle" id="themeToggle" title="Switch dark/light mode">
+        <i class="fas fa-moon"></i>
+        <span>Dark</span>
+      </button>
+      <div class="phone-badge">
+        <i class="fas fa-phone-alt"></i> 01014956078
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== SCROLL CONTAINER ========== -->
+<main class="cv-scroll-container">
+
+  <!-- PAGE 1 -->
+  <section id="page1" class="cv-page">
+    <div class="page-header">
+      <span class="page-number">01</span>
+      <h2 class="page-title"><i class="fas fa-user-circle"></i> Personal profile</h2>
+    </div>
+    <div class="personal-content">
+      <div class="profile-image-section">
+        <div class="image-frame">
+          <!-- using placeholder for demo, replace with faw.jpeg if exists -->
+          <img src="faw.jpeg" alt="Fawzy Hamdy" class="profile-img">
+        </div>
+        <h1 class="profile-name">Fawzy Hamdy</h1>
+        <div class="profile-title">Fullstack .NET Developer</div>
+      </div>
+      <div class="personal-details">
+        <div class="detail-card"><i class="fas fa-phone-alt"></i><div><span class="detail-label">Phone</span><div class="detail-value" dir="ltr">01014956078</div></div></div>
+        <div class="detail-card"><i class="fas fa-envelope"></i><div><span class="detail-label">Email</span><div class="detail-value">fawzyhamdy25@gmail.com</div></div></div>
+        <div class="detail-card"><i class="fas fa-map-marker-alt"></i><div><span class="detail-label">Location</span><div class="detail-value">Beni Suef, Egypt</div></div></div>
+        <div class="detail-card"><i class="fas fa-globe"></i><div><span class="detail-label">Website</span><div class="detail-value">fawzy.dev</div></div></div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <div class="social-links">
+        <a href="https://github.com/Fawzy9"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/fawzy-hamdy-7177a0328/"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/fawzy.hamdy.574566"><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section id="page2" class="cv-page">
+    <div class="page-header">
+      <span class="page-number">02</span>
+      <h2 class="page-title"><i class="fas fa-graduation-cap"></i> Education & Experience</h2>
+    </div>
+    <div class="education-section">
+      <h3 class="section-subtitle"><i class="fas fa-university"></i> Education</h3>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-school"></i></div>
+        <div class="edu-details">
+          <h4>East Port Said National University</h4>
+          <p>Bachelor of Information Systems · 2024</p>
+        </div>
+      </div>
+    </div>
+    <div class="experience-section">
+      <h3 class="section-subtitle"><i class="fas fa-briefcase"></i> Experience</h3>
+      <div class="exp-card">
+        <div class="exp-year">2022 – now</div>
+        <div class="exp-details">
+          <h4>Fullstack .NET Developer</h4>
+          <p style="color:#2f5e72;">Tatweer Digital Solutions</p>
+          <ul><li>Built ERP modules with .NET Core 8 & React</li><li>Optimized SQL queries & database design</li><li>Integrated RESTful APIs & Azure services</li></ul>
+        </div>
+      </div>
+      <div class="exp-highlight"><i class="fas fa-award"></i> <strong>2 years</strong> of professional experience <i class="fas fa-award"></i></div>
+    </div>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section id="page3" class="cv-page">
+    <div class="page-header">
+      <span class="page-number">03</span>
+      <h2 class="page-title"><i class="fas fa-cogs"></i> Skills & Ambitions</h2>
+    </div>
+    <div class="skills-section">
+      <h3 class="section-subtitle"><i class="fas fa-code"></i> Tech stack</h3>
+      <div class="skill-category">
+        <span class="skill-main">Fullstack .NET</span>
+        <div class="skill-tags">
+          <span class="skill-tag">C#</span><span class="skill-tag">ASP.NET Core</span><span class="skill-tag">EF Core</span>
+          <span class="skill-tag">SQL Server</span><span class="skill-tag">CSS</span><span class="skill-tag">JavaScript</span><span class="skill-tag">Html</span>
+        </div>
+      </div>
+      <div class="skill-progress">
+        <div class="progress-item"><span>.NET Core</span><div class="progress-bar"><div style="width:90%"></div></div></div>
+        <div class="progress-item"><span>C#</span><div class="progress-bar"><div style="width:80%"></div></div></div>
+        <div class="progress-item"><span>SQL</span><div class="progress-bar"><div style="width:75%"></div></div></div>
+      </div>
+    </div>
+
+    <div class="projects-section">
+      <h3 class="section-subtitle"><i class="fas fa-folder-open"></i> My Projects</h3>
+      <div class="skill-category" style="margin-bottom: 1rem;">
+        <span class="skill-main"><i class="fas fa-utensils"></i> Restaurant</span>
+        <div class="skill-tags"><span class="skill-tag">ASP.NET Core</span><span class="skill-tag">SQL Server</span><span class="skill-tag">Bootstrap</span><span class="skill-tag">JavaScript</span></div>
+        <a href="https://fawzy9.github.io/Fawzyrestaurant/" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+      </div>
+      <div class="skill-category" style="margin-bottom: 1rem;">
+        <span class="skill-main"><i class="fas fa-brain"></i> Pharon Recognition</span>
+        <div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">TensorFlow</span><span class="skill-tag">OpenCV</span><span class="skill-tag">Flask</span></div>
+        <a href="https://fawzy9.github.io/Egyptian-Museum/" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+      </div>
+      <div class="skill-category" style="margin-bottom: 1rem;">
+        <span class="skill-main"><i class="fas fa-bread-slice"></i> Bakery</span>
+        <div class="skill-tags"><span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">JavaScript</span><span class="skill-tag">PHP</span></div>
+        <a href="https://fawzy9.github.io/Bakary/" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+      </div>
+    </div>
+
+    <div class="hobbies-section">
+      <h3 class="section-subtitle"><i class="fas fa-heart"></i> Interests</h3>
+      <div class="hobbies-grid">
+        <div class="hobby-card"><i class="fas fa-flag"></i> <span>Join a major company</span></div>
+        <div class="hobby-card"><i class="fas fa-laptop"></i> <span>Open source</span></div>
+        <div class="hobby-card"><i class="fas fa-chess"></i> <span>Business strategy</span></div>
+      </div>
+    </div>
+
+    <div class="goal-section">
+      <div class="goal-card">
+        <i class="fas fa-bullseye"></i>
+        <div><h4>Primary goal</h4><p>Joining one of the major companies to lead impactful projects</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="cv-footer">
+  <div class="footer-content">
+    <span><i class="fas fa-phone"></i> 01014956078</span>
+    <span><i class="fas fa-envelope"></i> fawzyhamdy25@gmail.com</span>
+    <span><i class="fas fa-map-pin"></i> Beni Suef, Egypt</span>
+  </div>
+</footer>
+
+<script src="js.js"></script>
+</body>
+</html>
