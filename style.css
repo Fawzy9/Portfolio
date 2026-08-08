@@ -592,3 +592,222 @@
     body.dark-mode .footer-content {
       color: #cde1ef;
     }
+/* ==========================================
+   RESPONSIVE & MOBILE OPTIMIZATIONS
+   ========================================== */
+
+/* 1. Fluid Typography & Global Resets for Mobile */
+html {
+  font-size: 16px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 2. Media Query for Tablets and Mobile (max-width: 768px) */
+@media screen and (max-width: 768px) {
+
+  /* --- Navbar Adjustments --- */
+  .navbar {
+    padding: 0.6rem 1rem;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  .nav-links a {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .nav-controls {
+    width: 100%;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+
+  .phone-badge {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.9rem;
+  }
+
+  .theme-toggle {
+    font-size: 0.85rem;
+    padding: 0.35rem 0.8rem;
+  }
+
+  /* --- Container & Pages Adjustments --- */
+  .cv-scroll-container {
+    margin: 1rem auto;
+    padding: 0 0.8rem;
+    gap: 1.5rem;
+  }
+
+  .cv-page {
+    padding: 1.5rem 1rem;
+    border-radius: 1.5rem; /* تقليل الحواف لتوفير مساحة */
+  }
+
+  .page-header {
+    gap: 0.8rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .page-number {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+
+  .page-title {
+    font-size: 1.3rem;
+  }
+
+  /* --- Profile Section --- */
+  .personal-content {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .image-frame {
+    width: 150px;
+    height: 150px;
+  }
+
+  .profile-name {
+    font-size: 1.6rem;
+  }
+
+  .profile-title {
+    font-size: 0.9rem;
+    padding: 0.3rem 1.2rem;
+  }
+
+  .personal-details {
+    grid-template-columns: 1fr; /* جعل التفاصيل كارت واحد لكل سطر */
+    gap: 0.8rem;
+  }
+
+  .detail-card {
+    padding: 0.9rem 1rem;
+    border-radius: 1.2rem;
+  }
+
+  .detail-card i {
+    font-size: 1.4rem;
+    width: 1.8rem;
+  }
+
+  .detail-value {
+    font-size: 0.9rem;
+    word-break: break-word; /* منع طفح الإيميل أو اللينك خارج الكارت */
+  }
+
+  /* --- Education & Experience --- */
+  .section-subtitle {
+    font-size: 1.2rem;
+    margin: 1.2rem 0 0.8rem 0;
+  }
+
+  .edu-card, .exp-card {
+    flex-direction: column;
+    padding: 1rem;
+    border-radius: 1.2rem;
+    gap: 0.8rem;
+  }
+
+  .exp-year {
+    font-size: 0.85rem;
+    padding: 0.2rem 0.8rem;
+  }
+
+  .exp-highlight {
+    font-size: 0.95rem;
+    padding: 0.8rem;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  /* --- Skills & Projects --- */
+  .skill-category {
+    padding: 1rem;
+    border-radius: 1.2rem;
+  }
+
+  .skill-tags {
+    gap: 0.4rem;
+  }
+
+  .skill-tag {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.8rem;
+  }
+
+  .progress-item span:first-child {
+    width: 75px;
+    font-size: 0.85rem;
+  }
+
+  /* --- Hobbies & Goals --- */
+  .hobbies-grid {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 0.6rem;
+  }
+
+  .hobby-card {
+    padding: 0.8rem 0.5rem;
+    font-size: 0.85rem;
+    border-radius: 1.2rem;
+  }
+
+  .goal-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.2rem;
+    border-radius: 1.2rem;
+    gap: 0.8rem;
+  }
+
+  /* --- Footer --- */
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* 3. Extra Small Screens (Phones under 480px) */
+@media screen and (max-width: 480px) {
+  .nav-links {
+    flex-wrap: wrap;
+  }
+  
+  .nav-links a {
+    font-size: 0.8rem;
+    padding: 0.35rem 0.7rem;
+  }
+
+  .profile-name {
+    font-size: 1.4rem;
+  }
+
+  .page-title {
+    font-size: 1.15rem;
+  }
+}
